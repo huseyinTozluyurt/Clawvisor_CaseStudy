@@ -1,0 +1,37 @@
+[
+  {
+    "source": "GitHub",
+    "topic": "MCP security",
+    "text": "Developers are discussing how MCP servers can expose tools too broadly if authorization is not scoped per task.",
+    "engagement": 86,
+    "intent": "developer_interest"
+  },
+  {
+    "source": "LinkedIn",
+    "topic": "AI agent governance",
+    "text": "CTOs are asking how to safely let AI agents access company tools without exposing credentials or losing auditability.",
+    "engagement": 74,
+    "intent": "enterprise_pain"
+  },
+  {
+    "source": "Hacker News",
+    "topic": "Agent credential risk",
+    "text": "Technical users worry that AI agents holding API keys can perform unintended destructive actions.",
+    "engagement": 91,
+    "intent": "security_concern"
+  },
+  {
+    "source": "X/Twitter",
+    "topic": "AI coding agents",
+    "text": "AI coding agents are becoming useful, but teams want approval layers before allowing write access to GitHub or production systems.",
+    "engagement": 68,
+    "intent": "developer_interest"
+  },
+  {
+    "source": "Reddit",
+    "topic": "OAuth for agents",
+    "text": "Users say OAuth scopes are too broad for autonomous AI agents and ask for purpose-based access control.",
+    "engagement": 63,
+    "intent": "market_education"
+  }
+]

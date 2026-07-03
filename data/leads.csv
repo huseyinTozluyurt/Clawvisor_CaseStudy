@@ -1,0 +1,6 @@
+company,role,company_type,employees,pain_point,urgency,source
+SecureFlow AI,CTO,AI startup,22,Agents need Gmail and Slack access safely,High,Website demo
+DevOpsPilot,Head of Engineering,SaaS,85,AI coding agents need GitHub approval workflow,Medium,LinkedIn
+MediAssist Systems,Security Lead,Healthcare,420,Compliance team worries about agent access to patient documents,High,Inbound email
+SoloAgentLab,Founder,Indie developer,1,Wants to test agent credential vaulting,Low,GitHub
+FinanceOps Cloud,CISO,Fintech,650,Needs audit logs and policy controls for internal AI agents,Critical,YC referral

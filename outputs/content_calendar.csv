@@ -1,0 +1,8 @@
+date,format,topic,keyword,angle
+2026-07-03,LinkedIn post,Agent credential risk,AI agent authorization,Explain why agents should never directly hold API keys or OAuth tokens.
+2026-07-04,Technical blog draft,MCP security,MCP security,Explain why MCP tools need task-level authorization before production usage.
+2026-07-05,X/Twitter thread,AI agent governance,agent credential vaulting,Show how companies can let agents act without losing control.
+2026-07-06,Newsletter section,AI coding agents,AI agent governance,Position approval workflows as a safety layer for GitHub and shell actions.
+2026-07-07,GitHub discussion post,OAuth for agents,purpose-based access control,Compare traditional OAuth scopes with purpose-based authorization.
+2026-07-08,Landing page experiment,Agent credential risk,agent audit logs,Explain why agents should never directly hold API keys or OAuth tokens.
+2026-07-09,Case study outline,MCP security,AI agent authorization,Explain why MCP tools need task-level authorization before production usage.
